@@ -83,10 +83,35 @@ cl.exe /nologo /std:c++20 /utf-8 /EHsc /W4 src/algorithms.cpp tests/algorithms_t
 | [需求与设计](Project_Requirements_and_Design.md) | 算法依据、验收用例、原定分工与修订说明 |
 | [AI 辅助编程记录](AI_Prompts_Log.md) | 三次交互、AI 输出节选和验证结果 |
 
-## 六、贡献与分工
+## 六、GitHub 仓库与版本记录
 
-**项目负责人及实际完成人：组长**。由组长确定题目和需求、提供设计材料、提出界面反馈并组织交付，使用 Codex 辅助完成代码生成、调试、测试及文档整理。六人原定分工见[设计文档](Project_Requirements_and_Design.md)。本次实现由组长个人推进，未形成多人分支、PR 审查或合并冲突记录。
+**仓库地址**　[https://github.com/Xiaoming-325/BinarySearchVisualizer](https://github.com/Xiaoming-325/BinarySearchVisualizer)
 
-## 七、开源协议
+主分支为 `main`。仓库提供 Visual Studio 工程、源码、测试和文档。提交包另附可直接运行的 Windows 程序。
+
+### 克隆项目并查看提交
+
+```powershell
+git clone https://github.com/Xiaoming-325/BinarySearchVisualizer.git
+cd BinarySearchVisualizer
+git log --oneline --graph --all
+```
+
+### Git 记录
+
+项目由组长独立开发，完成首版后开始使用 Git 管理版本。公开记录从导入现有工程开始，未形成多人分支、Pull Request 审查或合并冲突记录。
+
+| 记录 | 内容 |
+| --- | --- |
+| [`1f682d5`](https://github.com/Xiaoming-325/BinarySearchVisualizer/commit/1f682d55260becba99e964e4b474de5b28b88ac1) | 导入二分查找可视化现有版本，包含 VS 工程、测试和课程文档 |
+| [README 更新记录](https://github.com/Xiaoming-325/BinarySearchVisualizer/commits/main/README.md) | 补充仓库地址、克隆命令和 Git 记录 |
+
+[查看主分支全部提交](https://github.com/Xiaoming-325/BinarySearchVisualizer/commits/main/)
+
+## 七、贡献与分工
+
+**项目负责人及实际完成人：组长**。由组长确定题目和需求、提供设计材料、提出界面反馈并组织交付，使用 Codex 辅助完成代码生成、调试、测试及文档整理。六人原定分工见[设计文档](Project_Requirements_and_Design.md)。
+
+## 八、开源协议
 
 本项目采用 [MIT License](LICENSE)。EasyX 等第三方组件遵循各自的许可条款。
